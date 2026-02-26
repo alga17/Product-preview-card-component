@@ -1,0 +1,121 @@
+:root {
+    --Green_500: hsl(158, 36%, 37%);
+    --Green_700: hsl(158, 42%, 18%);
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+
+}
+
+body {
+    display: flex;
+    font-family: "Fraunces", sans-serif;
+    background-color: var(--Cream);
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    min-height: 100vh;
+
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+.card_component {
+    display: flex;
+    height: 410px;
+    width: 580px;
+    background-color: var(--White);
+    border-radius: 10px;
+
+
+}
+
+.card_img {
+    width: 50%;
+    border-radius: 10px 0 0 10px;
+}
+
+.description {
+
+
+}
+
+.title_card {
+    letter-spacing: 0.5em;
+    font-size: 10px;
+    color: var(--Green_500);
+    font-weight: 600;
+    margin: 30px 0 15px 25px;
+
+
+    font-family: "Montserrat", sans-serif;
+}
+
+.name_card {
+    margin: 10px 65px 0 20px;
+    font-size: 30px;
+}
+
+.description_text {
+    font-family: "Montserrat", sans-serif;
+    color: rgb(141, 141, 141);
+    font-weight: 400;
+    font-size: 15px;
+    margin: 15px 20px 0 20px;
+}
+
+.price { 
+    display: flex;
+}
+
+.new_price {
+    color: var(--Green_500);
+    font-size: 30px;
+    font-weight: 700;
+    margin: 20px 0 0 20px;
+
+}
+
+.previous_price {
+    text-decoration: line-through;
+    color: var(--Green_500);
+    font-size: 14px;
+    margin: 30px 0 0 20px;
+    
+}
+
+.icon_button {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    padding: 15px 70px;
+    background-color: var(--Green_500);
+    margin: 20px auto 0;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;   
+
+}
+
+.icon_button:hover {
+    background-color: var(--Green_700);
+}
+
+.icon {
+    display: block;
+    width: 15px;
+    height: 15px;
+}
+
+.button_name {
+    margin: auto;
+    margin-left: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--White);
+}
+
